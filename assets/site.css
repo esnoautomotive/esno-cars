@@ -1,0 +1,40 @@
+/* Esno Automotive Group — Route B static layer.
+   Palette matched to esnoautomotive.com: deep navy, navy-blue accent,
+   silver/white neutrals. No yellow, ever. */
+*{box-sizing:border-box}
+body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0;color:#0f172a;background:#f8fafc;line-height:1.55}
+a{color:#2563eb}
+header.site-head{background:#060b14;color:#fff;border-bottom:4px solid #2563eb}
+.head-in{max-width:1080px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.head-in img.board{height:88px;width:auto;background:#fff;border-radius:6px;padding:4px}
+.head-cta{margin-left:auto}
+.btn{display:inline-block;background:#2563eb;color:#fff;padding:12px 20px;text-decoration:none;font-weight:700;border-radius:8px}
+.btn:hover{background:#1e3a8a}
+.btn.alt{background:#fff;color:#0b1324;border:2px solid #0b1324}
+.btn.alt:hover{background:#e2e8f0}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 8px}
+h1{font-size:31px;margin:6px 0 14px;color:#0b1324;line-height:1.2}
+h2{color:#0b1324}
+.price{font-size:27px;font-weight:800;color:#0b1324;margin:10px 0 2px}
+.fee{color:#475569;margin:2px 0 10px}
+img.lead{width:100%;max-width:860px;height:auto;border:1px solid #cbd5e1;border-radius:10px;box-shadow:0 6px 24px rgba(6,11,20,.18);display:block}
+.gallery{margin-top:10px}
+.gallery img{width:32%;max-width:275px;height:auto;margin:0 1% 10px 0;border:1px solid #e2e8f0;border-radius:8px;vertical-align:top}
+table{border-collapse:collapse;margin:18px 0;background:#fff;min-width:320px}
+td{border:1px solid #e2e8f0;padding:9px 16px}
+tr td:first-child{font-weight:700;color:#0b1324;background:#f1f5f9}
+.cta-row{margin:18px 0}
+.cta-row .btn{margin:0 10px 10px 0}
+footer{background:#060b14;color:#94a3b8;padding:26px 20px;font-size:14px;margin-top:36px}
+.foot-in{max-width:1080px;margin:0 auto}
+footer a{color:#fff}
+footer strong{color:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;box-shadow:0 2px 10px rgba(6,11,20,.06)}
+.card img.thumb{width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0;margin-bottom:10px}
+.card h2{margin:4px 0 6px;font-size:19px}
+.card h2 a{color:#0b1324;text-decoration:none}
+.card h2 a:hover{color:#2563eb}
+.card .price{font-size:21px;margin:4px 0}
+.card p{margin:4px 0;color:#334155}
+@media (max-width:640px){.head-cta{margin-left:0}.gallery img{width:48%}h1{font-size:25px}}
